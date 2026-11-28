@@ -1,7 +1,8 @@
 /* Numerolojim · araç arayüzü canlandırma katmanı (yalnızca görsel)
    Hesaplamalara dokunmaz: sonuç kutusu (.calc-out) dolunca sayıları sayarak gösterir,
    çubukları doldurur, uyum yüzdesini halka göstergeye çevirir, kartları sırayla getirir.
-   Formda gün → ay → yıl arasında otomatik geçiş yapar. Hiçbir veri saklamaz. */
+   Formda gün → ay → yıl arasında otomatik geçiş yapar; her sonucun altına eğlence/kehanet değildir notunu ekler.
+   Hiçbir veri saklamaz. */
 (function (w, doc) {
   "use strict";
   var az = w.matchMedia && w.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -35,8 +36,20 @@
     w.requestAnimationFrame(function () { w.requestAnimationFrame(function () { h.style.setProperty("--p", m[1]); }); });
   }
 
+  /* Her sonucun altına aynı hatırlatma: eğlence ve kendini tanıma amaçlıdır, kehanet değildir */
+  var NOT = "Bu sonuç eğlence ve kendini tanıma amaçlı sembolik bir yorumdur; fal ya da kehanet değildir. Gelecek ve gayb yalnızca Allah'a aittir.";
+  function notEkle(out) {
+    if (out.classList.contains("melek-out") || out.querySelector(".cnl-not,.err")) return;
+    if ((doc.documentElement.lang || "tr").slice(0, 2) !== "tr") return;
+    var p = doc.createElement("p");
+    p.className = "note cnl-not";
+    p.textContent = NOT;
+    out.appendChild(p);
+  }
+
   function canlandir(out) {
     if (out.hidden || !out.firstElementChild) return;
+    notEkle(out);
     var kartlar = out.children, i;
     for (i = 0; i < kartlar.length; i++) {
       kartlar[i].style.setProperty("--i", Math.min(i, 8));

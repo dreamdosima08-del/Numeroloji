@@ -1,5 +1,5 @@
 /* Uyum Laboratuvarı · game.js
-   8 deney: iki kader sayısı karşılaşır, oyuncu uyumun hangi bantta olduğunu tahmin eder.
+   8 deney: iki kader sayısı karşılaşır, oyuncu uyumun hangi bantta olduğunu bulur.
    Puanlar sitedeki uyum testinin kullandığı tabloyla (NMJ.ciftPuan) birebir aynıdır. */
 (function (w, doc) {
   "use strict";
@@ -44,7 +44,7 @@
         el("i", { class: "ul-arti", "aria-hidden": "true" }, "+"),
         el("div", { class: "ul-sayi" }, [el("b", null, String(c[1])), el("span", null, ad(c[1]))])
       ]));
-      var sec = el("div", { class: "oy-secenekler", role: "group", "aria-label": "Uyum tahmini" });
+      var sec = el("div", { class: "oy-secenekler", role: "group", "aria-label": "Uyum bandı seçimi" });
       var geri = el("div", { class: "oy-geri", "aria-live": "polite" });
       BANT.forEach(function (b) {
         sec.appendChild(el("button", { type: "button", class: "oy-secenek", "data-b": b.id, onclick: function (e) {
@@ -53,7 +53,7 @@
           [].forEach.call(sec.children, function (x) { x.disabled = true; if (x.getAttribute("data-b") === dogruB.id) x.classList.add("dogru"); });
           if (!tamam) e.currentTarget.classList.add("yanlis");
           if (tamam) { bilinen++; puan += 100; }
-          geri.appendChild(el("p", { class: tamam ? "oy-dogru" : "oy-yanlis" }, (tamam ? "Doğru tahmin! " : "Bu sefer olmadı. ") + c[0] + " ile " + c[1] + " uyumu: %" + p + " (" + dogruB.ad.toLowerCase() + ")"));
+          geri.appendChild(el("p", { class: tamam ? "oy-dogru" : "oy-yanlis" }, (tamam ? "Doğru bildin! " : "Bu sefer olmadı. ") + c[0] + " ile " + c[1] + " uyumu: %" + p + " (" + dogruB.ad.toLowerCase() + ")"));
           if (bilgi) {
             geri.appendChild(el("p", { class: "ul-etiket" }, bilgi.l));
             geri.appendChild(el("p", { class: "oy-aciklama" }, String(bilgi.d).split(". ")[0].replace(/\.$/, "") + "."));
@@ -79,7 +79,7 @@
       a.appendChild(el("p", { class: "oy-ust" }, "Deneyler tamamlandı"));
       a.appendChild(el("h2", { tabindex: "-1" }, TUR + " deneyden " + bilinen + " doğru: " + unvan));
       a.appendChild(el("div", { class: "oy-istat uc" }, [
-        el("div", null, [el("b", null, String(bilinen) + "/" + TUR), el("span", null, "Doğru tahmin")]),
+        el("div", null, [el("b", null, String(bilinen) + "/" + TUR), el("span", null, "Doğru cevap")]),
         el("div", null, [el("b", null, String(puan)), el("span", null, "Puan")]),
         el("div", null, [el("b", null, "+" + kazan), el("span", null, "XP")])
       ]));

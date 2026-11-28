@@ -1,4 +1,4 @@
-/* Şans Çarkı · game.js
+/* Günün Çarkı · game.js
    Günde bir kez çevrilen sayı çarkı: çıkan sayı günün teması olur ve küçük bir kişisel gelişim görevi verir.
    Fal ya da kehanet değildir: çark tamamen rastgele döner, amaç güne küçük ve güzel bir adım eklemektir. */
 (function (w, doc) {

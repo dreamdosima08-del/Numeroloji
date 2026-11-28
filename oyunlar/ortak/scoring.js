@@ -26,7 +26,7 @@
     gorevci:    { ad: "Görev Avcısı", aciklama: "Bir günün bütün görevlerini tamamladın.", ikon: "☑" },
     usta:       { ad: "Numeroloji Ustası", aciklama: "En yüksek seviyeye ulaştın.", ikon: "♛" },
     keskin_goz: { ad: "Keskin Göz", aciklama: "Sayı Avcısı'nda tek turda 400 puanı geçtin.", ikon: "◉" },
-    uyumcu:     { ad: "Uyum Uzmanı", aciklama: "Uyum Laboratuvarı'nda 8 tahminden en az 7'sini bildin.", ikon: "∞" },
+    uyumcu:     { ad: "Uyum Uzmanı", aciklama: "Uyum Laboratuvarı'nda 8 denemeden en az 7'sini bildin.", ikon: "∞" },
     koleksiyon: { ad: "Sayı Koleksiyoncusu", aciklama: "Sayıların Sırrı'nda 12 bilgi kartının hepsini topladın.", ikon: "▦" },
     carkci:     { ad: "Günün Yolcusu", aciklama: "Günün çarkını ilk kez çevirdin.", ikon: "✺" },
     iyilik:     { ad: "Küçük Adımlar", aciklama: "Çarktan çıkan günlük görevi tamamladın.", ikon: "♡" },

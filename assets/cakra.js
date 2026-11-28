@@ -220,9 +220,9 @@
     var d=n.split(""), uniq=d.filter(function(x,i){return d.indexOf(x)===i});
     var parts=uniq.map(function(x){return M.R[x]});
     var sum=d.reduce(function(a,x){return a+(+x)},0);while(sum>9)sum=String(sum).split("").reduce(function(a,x){return a+(+x)},0);
-    var m="Şu an "+raw.trim()+" gördün. "+(parts.length>1?"Bu sayı "+parts.slice(0,-1).join(", ")+" ve "+parts[parts.length-1]+" temalarını bir araya getiriyor.":"Bu sayı "+parts[0]+" temasının güçlenmiş halidir.")+" Kökü "+sum+": "+M.R[String(sum)]+". Bugün bu temaya dikkat et.";
+    var m=raw.trim()+" sayısını sık görüyorsan: "+(parts.length>1?"numerolojide bu sayı "+parts.slice(0,-1).join(", ")+" ve "+parts[parts.length-1]+" temalarını bir araya getirir.":"numerolojide bu sayı "+parts[0]+" temasının vurgulanmış hâlidir.")+" Kökü "+sum+": "+M.R[String(sum)]+". Bunu kendine küçük bir hatırlatma olarak düşünebilirsin.";
     var rep=uniq.length===1&&d.length>=3?(d[0]+d[0]+d[0]):null;
-    return{n:n,b:"Kişisel mesajın",m:m,u:rep&&M.M[rep]?M.M[rep].u:null};
+    return{n:n,b:"Sembolik yorum",m:m,u:rep&&M.M[rep]?M.M[rep].u:null};
   }
   function isTime(n){return n.length===4&&+n.slice(0,2)<24&&+n.slice(2)<60}
   function bindMelek(form){
@@ -231,7 +231,7 @@
       var r=melekMsg(raw);
       out.hidden=false;
       if(!r){out.innerHTML='<p class="err">Bir sayı yaz (ör. 111, 444 ya da 11:11).</p>';return}
-      out.innerHTML='<div class="melek-res"><p class="melek-num">'+esc(isTime(r.n)?r.n.slice(0,2)+":"+r.n.slice(2):r.n)+'</p><p class="melek-b">'+esc(r.b)+'</p><p class="melek-m">'+esc(r.m)+'</p>'+(r.u?'<a class="btn ghost" href="'+r.u+'">Ayrıntılı anlamını oku</a>':'')+'</div>';
+      out.innerHTML='<div class="melek-res"><p class="melek-num">'+esc(isTime(r.n)?r.n.slice(0,2)+":"+r.n.slice(2):r.n)+'</p><p class="melek-b">'+esc(r.b)+'</p><p class="melek-m">'+esc(r.m)+'</p>'+(r.u?'<a class="btn ghost" href="'+r.u+'">Ayrıntılı anlamını oku</a>':'')+'<p class="note" style="margin-top:.8rem">Sembolik bir yorumdur; fal ya da kehanet değildir, eğlence ve kendini tanıma amaçlıdır. Gaybı yalnızca Allah bilir.</p></div>';
       track("melek_terminal",{n:r.n});
     }
     form.addEventListener("submit",function(e){e.preventDefault();show(form.n.value||"")});

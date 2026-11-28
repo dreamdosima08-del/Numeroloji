@@ -651,3 +651,6 @@ a.nc:hover{transform:translateY(-2px);box-shadow:0 10px 24px -14px rgba(221,180,
 .calc fieldset:not(:has(legend)){padding:0;border:0;background:none}
 .calc fieldset.cnl-ust{border-bottom:0;border-radius:14px 14px 0 0;padding-bottom:.2rem;margin-bottom:0}
 .calc fieldset:has(legend)+fieldset:not(:has(legend)){margin-top:-.75rem;padding:.55rem .85rem .9rem;border:1px solid rgba(255,255,255,.07);border-top:0;border-radius:0 0 14px 14px;background:rgba(255,255,255,.025)}
+/* eğlence / kehanet değildir hatırlatması */
+.eglence-not{display:inline-block;margin:.2rem 0 1rem;padding:.45rem .9rem;border-radius:999px;font-size:.8rem;line-height:1.4;color:var(--mist);background:rgba(255,255,255,.04);border:1px solid rgba(221,180,90,.25)}
+.cnl-not{font-size:.82rem;opacity:.9}
