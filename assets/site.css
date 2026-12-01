@@ -654,3 +654,23 @@ a.nc:hover{transform:translateY(-2px);box-shadow:0 10px 24px -14px rgba(221,180,
 /* eğlence / kehanet değildir hatırlatması */
 .eglence-not{display:inline-block;margin:.2rem 0 1rem;padding:.45rem .9rem;border-radius:999px;font-size:.8rem;line-height:1.4;color:var(--mist);background:rgba(255,255,255,.04);border:1px solid rgba(221,180,90,.25)}
 .cnl-not{font-size:.82rem;opacity:.9}
+/* Harf sayfası canlı kutu: İsminde bu harf var mı? */
+.hk{position:relative;margin:1.2rem 0 1.6rem;padding:1.1rem 1.1rem 1.15rem;border-radius:20px;border:1px solid rgba(221,180,90,.32);
+  background:radial-gradient(120% 90% at 100% 0%,rgba(139,108,240,.2),transparent 60%),linear-gradient(165deg,#251E50,var(--night-2));box-shadow:0 18px 40px -28px rgba(0,0,0,.9)}
+.hk-b{margin:0 0 .7rem;font-family:var(--display,Fraunces),serif;font-weight:700;font-size:1.22rem;color:var(--paper)}
+.hk-b span{color:var(--brass-2);margin-right:.25rem}
+.hk-i{display:block}
+.hk-i input{width:100%;font-size:1.1rem;padding:.85rem 1rem;border-radius:14px;color:var(--paper);background:rgba(12,9,32,.6);border:1px solid rgba(255,255,255,.14);transition:border-color .18s,box-shadow .18s}
+.hk-i input:focus{outline:none;border-color:var(--brass-2);box-shadow:0 0 0 4px rgba(221,180,90,.16)}
+.hk-out:empty{display:none}
+.hk-out{margin-top:.9rem;animation:cnl-gir .4s ease both}
+.hk-cips{display:flex;flex-wrap:wrap;gap:.4rem}
+.hk-c{display:inline-flex;flex-direction:column;align-items:center;min-width:2.5rem;padding:.35rem .4rem .3rem;border-radius:11px;text-decoration:none;color:var(--paper);background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);transition:transform .15s}
+.hk-c b{font-size:1.1rem;line-height:1.1}.hk-c small{font-size:.7rem;color:var(--mist)}
+.hk-c.sesli{border-color:rgba(139,108,240,.45)}
+.hk-c.on{background:linear-gradient(180deg,#F6DA92,var(--brass));color:#1B1430;border-color:transparent;box-shadow:0 0 18px -4px rgba(241,207,126,.8);transform:translateY(-2px)}
+.hk-c.on small{color:#4a3a12}
+a.hk-c:hover{transform:translateY(-2px)}
+.hk-m{margin:.8rem 0 .2rem;line-height:1.5}
+.hk-s{margin:0 0 .8rem;color:var(--mist);font-size:.92rem}.hk-s b{color:var(--brass-2);font-size:1.1rem}
+.hk-d{display:flex;flex-wrap:wrap;gap:.5rem}.hk-d .btn{flex:1 1 12rem;justify-content:center}
