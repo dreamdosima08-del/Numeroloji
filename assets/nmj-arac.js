@@ -570,7 +570,7 @@
     if (tur === "takvim") {
       formDoldur(f);
       var ty = f.querySelector("[name=ty]"), bugun = new Date();
-      if (ty) ty.value = String(bugun.getMonth() >= 10 ? bugun.getFullYear() + 1 : bugun.getFullYear());
+      if (ty && !ty.hasAttribute("data-sabit")) ty.value = String(bugun.getMonth() >= 10 ? bugun.getFullYear() + 1 : bugun.getFullYear());
       f.addEventListener("submit", function (e) { e.preventDefault(); takvimAnalizi(f, out, false); });
       if (location.hash === "#sonuc" && !tarihHata(formVeri(f))) { takvimAnalizi(f, out, true); setTimeout(function () { goster(out); }, 60); }
       return;
