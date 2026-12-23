@@ -1,0 +1,20 @@
+/* Yalnızca Android uygulamasında (html.in-app). Web sitesi ve arama motorları etkilenmez. */
+html.in-app .site-head{position:sticky;top:0;z-index:40}
+html.in-app .site-head .in{padding:.45rem .75rem .35rem;display:block}
+html.in-app .site-head .brand{font-size:1.02rem}
+html.in-app .site-head .brand img{width:28px;height:28px}
+html.in-app .site-nav{display:none}
+.uyg-sekme{display:grid;grid-template-columns:repeat(5,1fr);gap:.25rem;margin-top:.4rem}
+.uyg-sekme a{display:flex;flex-direction:column;align-items:center;gap:.15rem;padding:.35rem 0 .3rem;border-radius:12px;color:#b9b3d6;font-size:.7rem;font-weight:600;text-decoration:none;line-height:1.1}
+.uyg-sekme svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.uyg-sekme a[aria-current]{color:#1b1535;background:linear-gradient(180deg,#f3d27a,#dcae4c)}
+/* Araç sayfaları: hesaplama ilk ekranda */
+html.in-app .uyg-arac .crumbs{display:none}
+html.in-app .uyg-arac h1{font-size:1.4rem;line-height:1.25;margin:.2rem 0 .8rem}
+html.in-app .uyg-arac .calc{margin-top:0}
+html.in-app .calc fieldset .row{display:grid;grid-template-columns:1fr 1.5fr 1.25fr;gap:.5rem}
+html.in-app .calc fieldset .row>*{min-width:0;width:auto;max-width:none}
+html.in-app .calc fieldset .row>.w{grid-column:1/-1}
+html.in-app .calc fieldset .row input,html.in-app .calc fieldset .row select{width:100%;min-width:0;box-sizing:border-box}
+/* Sonuca kaydırınca başlık sabit menünün altında kalmasın */
+html.in-app{scroll-padding-top:104px}
