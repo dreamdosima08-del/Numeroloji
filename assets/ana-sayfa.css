@@ -1,0 +1,18 @@
+/* Yalnız ana sayfa: form üstte, 2027 şeridi, öne çıkan 6 kutu */
+.hero-home.yeni{padding:0}.hero-home.yeni .h1-ana{padding-bottom:.14em;display:inline-block}
+.hero-home+.calc{margin-top:.9rem;margin-bottom:1rem}
+.hero-home+.calc fieldset .row{display:grid;grid-template-columns:1fr 1.5fr 1.25fr;gap:.55rem}
+.hero-home+.calc fieldset .row>label{min-width:0;width:auto;max-width:none}
+.hero-home+.calc fieldset input,.hero-home+.calc fieldset select{width:100%;min-width:0;box-sizing:border-box}
+.hero-home+.calc .btn{width:100%}
+.yil-serit{display:flex;align-items:center;gap:.85rem;padding:.8rem 1rem;margin:0 0 .4rem;border-radius:16px;text-decoration:none;color:var(--paper);border:1px solid rgba(52,211,153,.45);background:linear-gradient(100deg,rgba(52,211,153,.2),rgba(122,96,200,.16))}
+.yil-serit .ys-no{font-family:"Fraunces",var(--display);font-size:1.7rem;line-height:1;color:#7EE8BE}
+.yil-serit .tx{display:flex;flex-direction:column;flex:1;min-width:0}.yil-serit .tx b{font-size:.97rem;line-height:1.3}.yil-serit .d{font-size:.8rem;color:var(--mist)}.yil-serit .ok{font-size:1.3rem;color:#7EE8BE}
+.prose h2.ana-bas{font-size:1.2rem;margin:1.5rem 0 .1rem;padding:0;border:0}
+.prose .tiles-once{grid-template-columns:repeat(2,1fr);gap:.6rem}
+.tiles-once .tile a{flex-direction:row;align-items:center;text-align:left;padding:.8rem .75rem;gap:.65rem}
+.tiles-once .tile .ic{flex:none}.tiles-once .tile b{font-size:.95rem}.tiles-once .tile .d{font-size:.75rem}
+main .arena-davet{display:flex;width:fit-content;margin:1.1rem auto .2rem!important}
+.hero-home+.calc h2{font-size:1.22rem}.hero-home+.calc p.sub{font-size:.9rem;margin:.3rem 0 .9rem}
+@media(min-width:760px){.prose .tiles-once{grid-template-columns:repeat(3,1fr);gap:.8rem}.prose h2.ana-bas{font-size:1.45rem}
+.hero-home+.calc form{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem;align-items:end}.hero-home+.calc form>*{min-width:0}.hero-home+.calc fieldset{border:0;background:none;padding:0;margin:0}.hero-home+.calc fieldset legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.hero-home+.calc form .btn{margin-top:1rem}.hero-home+.calc h2{font-size:1.5rem}.hero-home+.calc form>.row:nth-of-type(2),.hero-home+.calc .gizlilik{grid-column:1/-1}}
