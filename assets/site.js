@@ -109,7 +109,7 @@
 (function(){
   if(!/NumerolojimApp/.test(navigator.userAgent))return;
   var d=document; d.documentElement.classList.add("in-app");
-  var c=d.createElement("link"); c.rel="stylesheet"; c.href="/assets/uygulama-gorunum.css?v=1";
-  c.onload=function(){var s=d.createElement("script");s.src="/assets/uygulama-gorunum.js?v=1";d.body.appendChild(s)};
+  var c=d.createElement("link"); c.rel="stylesheet"; c.href="/assets/uygulama-gorunum.css?v=2";
+  c.onload=function(){var s=d.createElement("script");s.src="/assets/uygulama-gorunum.js?v=2";d.body.appendChild(s)};
   d.head.appendChild(c);
 })();

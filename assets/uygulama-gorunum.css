@@ -18,3 +18,14 @@ html.in-app .calc fieldset .row>.w{grid-column:1/-1}
 html.in-app .calc fieldset .row input,html.in-app .calc fieldset .row select{width:100%;min-width:0;box-sizing:border-box}
 /* Sonuca kaydırınca başlık sabit menünün altında kalmasın */
 html.in-app{scroll-padding-top:104px}
+/* İsteğe bağlı ek yorum kartı */
+.uyg-ek{margin:1rem 0;padding:1.1rem 1rem;border-radius:18px;border:1px solid rgba(221,180,90,.55);background:linear-gradient(160deg,rgba(221,180,90,.14),rgba(122,96,200,.14));text-align:center}
+.uyg-ek h3{margin:0 0 .35rem;color:#f3d27a;font-size:1.15rem}
+.uyg-ek p{margin:0 0 .8rem;font-size:.95rem}
+.uyg-ek button{width:100%;border:0;border-radius:12px;padding:.85rem;font:700 1rem "Albert Sans",sans-serif;color:#1b1535;background:linear-gradient(180deg,#f3d27a,#dcae4c)}
+.uyg-ek button[disabled]{opacity:.6}
+.uyg-ek small{display:block;margin-top:.5rem;opacity:.7;font-size:.75rem}
+.uyg-ek dl{margin:0;text-align:left}
+.uyg-ek dt{color:#f3d27a;font-weight:700;margin-top:.7rem;font-size:.85rem}
+.uyg-ek dd{margin:.15rem 0 0}
+.uyg-ek .uyg-not{margin:.9rem 0 0;font-size:.75rem;opacity:.7}
