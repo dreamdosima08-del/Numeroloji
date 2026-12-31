@@ -1,0 +1,17 @@
+/* Canlı harf tablosu */
+.ht{margin:1rem 0 1.6rem;padding:1rem;border-radius:20px;border:1px solid rgba(221,180,90,.35);background:linear-gradient(165deg,rgba(122,96,200,.2),rgba(20,16,44,.4))}
+.ht label{display:block;font-weight:600;color:var(--paper);margin-bottom:.45rem}
+.ht input{width:100%;font-size:1.1rem;padding:.8rem 1rem;border-radius:14px;color:var(--paper);background:rgba(12,9,32,.6);border:1px solid rgba(255,255,255,.18);box-sizing:border-box}
+.ht input:focus{outline:none;border-color:var(--brass-2);box-shadow:0 0 0 4px rgba(221,180,90,.16)}
+.ht .letter-grid{grid-template-columns:repeat(7,minmax(0,1fr));gap:.35rem;margin:.85rem 0 0}
+.ht .letter-cell{position:relative;padding:.42rem 0;border-radius:10px;transition:background .18s,opacity .18s,transform .18s}
+.ht .letter-ch{font-size:1.2rem;white-space:nowrap}.ht .letter-vl{font-size:.85rem;font-weight:600}
+.ht.dolu .letter-cell:not(.on){opacity:.42}
+.ht .letter-cell.on{background:linear-gradient(180deg,#F6DA92,var(--brass));border-color:transparent;transform:translateY(-1px)}
+.ht .letter-cell.on span{color:#1B1430}
+.ht .letter-cell[data-kez]:after{content:attr(data-kez);position:absolute;top:-.45rem;right:-.3rem;padding:0 .32rem;border-radius:8px;font-size:.72rem;font-weight:700;line-height:1.5;color:#fff;background:#7A60C8}
+.ht-out{margin-top:.9rem}.ht-out .ht-t{margin:0 0 .7rem;line-height:1.5;color:var(--mist)}.ht-out .ht-t b{font-size:1.35rem;color:var(--brass-2)}
+.ht-d{display:flex;flex-wrap:wrap;gap:.5rem}.ht-d .btn{flex:1 1 11rem;justify-content:center;text-align:center}
+.ht-n{margin:.7rem 0 0;font-size:.78rem;color:var(--mist)}
+.ht-tb td:first-child{font-family:var(--display);font-size:1.35rem;color:var(--brass-2)}.ht-tb td a{display:inline-block;min-width:1.1rem;padding:.2rem .12rem;font-weight:600}
+@media(min-width:760px){.ht{padding:1.4rem}.ht .letter-grid{grid-template-columns:repeat(10,minmax(0,1fr));gap:.5rem}}
